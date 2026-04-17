@@ -1,0 +1,26 @@
+.DS_Store
+
+# Go build/test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.coverprofile
+
+# Binaries / build output (common conventions)
+/bin/
+/dist/
+/out/
+
+# Tooling / caches
+.gocache/
+.gopath/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
